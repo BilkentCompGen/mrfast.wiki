@@ -16,10 +16,12 @@ mrFAST is a read mapper that is designed to map short reads to reference genome 
 Please pull the latest version from GitHub or download from [Sourceforge](http://mrfast.sf.net) page. Run 'make' to build mrFAST.
 
 mrFAST:
-1- generates an index of the reference genome and
-2- maps the reads to reference genome.
+
+1. generates an index of the reference genome and
+2. maps the reads to reference genome.
 
 Requirements:
-1- [zlib](http://zlib.net) for the ability to read compressed FASTQ and write compressed SAM files.
-2- C compiler (mrFAST is developed with gcc versions > 4.1.2)
+
+1. [zlib](http://zlib.net) for the ability to read compressed FASTQ and write compressed SAM files.
+2. C compiler (mrFAST is developed with gcc versions > 4.1.2)
 
