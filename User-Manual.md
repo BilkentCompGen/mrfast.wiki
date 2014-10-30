@@ -20,8 +20,25 @@ mrFAST:
 1. generates an index of the reference genome and
 2. maps the reads to reference genome.
 
-Requirements:
+**Requirements:**
 
-1. [zlib](http://zlib.net) for the ability to read compressed FASTQ and write compressed SAM files.
-2. C compiler (mrFAST is developed with gcc versions > 4.1.2)
+* [zlib](http://zlib.net) for the ability to read compressed FASTQ and write compressed SAM files.
+* C compiler (mrFAST is developed with gcc versions > 4.1.2)
 
+**Building**
+
+On Unix/Linux systems, we recommend using GNU gcc version > 4.1.2 as your compiler and type 'make' to build. Example: 
+
+`linux> make
+	
+gcc -c -O3 baseFAST.c -o baseFAST.o
+gcc -c -O3 CommandLineParser.c -o CommandLineParser.o
+gcc -c -O3 Common.c -o Common.o
+gcc -c -O3 HashTable.c -o HashTable.o
+gcc -c -O3 MrFAST.c -o MrFAST.o
+gcc -c -O3 Output.c -o Output.o
+gcc -c -O3 Reads.c -o Reads.o
+gcc -c -O3 RefGenome.c -o RefGenome.o
+gcc baseFAST.o CommandLineParser.o Common.o HashTable.o MrFAST.o Output.o Reads.o RefGenome.o  
+	-o mrFAST -lz -lm
+rm -rf *.o`
