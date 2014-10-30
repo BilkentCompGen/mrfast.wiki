@@ -3,3 +3,11 @@ mrFAST is a read mapper that is designed to map short reads to reference genome 
 **NOTE**: mrFAST is developed for Illumina, thus requires all reads to be at the same length. For paired-end reads, lengths of mates may be different from each other, but each "side" should have a uniform length.
 
 **_If the lengths of the reads are not the same in a file, it may crash or output incorrectly formatted SAM files._**
+
+***
+## Citations
+[Personalized copy number and segmental duplication maps using next-generation sequencing.](http://www.ncbi.nlm.nih.gov/pubmed/19718026) Can Alkan, Jeffrey M. Kidd, Tomas Marques-Bonet, Gozde Aksay, Francesca Antonacci, Fereydoun Hormozdiari, Jacob O. Kitzman, Carl Baker, Maika Malig, Onur Mutlu, S. Cenk Sahinalp, Richard A. Gibbs, Evan E. Eichler. Nature Genetics, Oct, 41(10):1061-1067, 2009.
+
+[Accelerating read mapping with FastHASH.](http://www.ncbi.nlm.nih.gov/pubmed/23369189) H. Xin, D. Lee, F. Hormozdiari, S. Yedkar, O. Mutlu, C. Alkan. BMC Genomics, 14(Suppl 1):S13, 2013.
+
+***
