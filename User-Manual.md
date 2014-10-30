@@ -29,7 +29,7 @@ mrFAST:
 
 On Unix/Linux systems, we recommend using GNU gcc version > 4.1.2 as your compiler and type 'make' to build. Example: 
 
-`linux> make
+``linux> make
 	
 gcc -c -O3 baseFAST.c -o baseFAST.o
 gcc -c -O3 CommandLineParser.c -o CommandLineParser.o
@@ -41,4 +41,4 @@ gcc -c -O3 Reads.c -o Reads.o
 gcc -c -O3 RefGenome.c -o RefGenome.o
 gcc baseFAST.o CommandLineParser.o Common.o HashTable.o MrFAST.o Output.o Reads.o RefGenome.o  
 	-o mrFAST -lz -lm
-rm -rf *.o`
+rm -rf *.o''
