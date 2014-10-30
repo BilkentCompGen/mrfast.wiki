@@ -41,3 +41,8 @@ On Unix/Linux systems, we recommend using GNU gcc version > 4.1.2 as your compil
       gcc baseFAST.o CommandLineParser.o Common.o HashTable.o MrFAST.o Output.o Reads.o RefGenome.o  
 	-o mrFAST -lz -lm
       rm -rf *.o
+
+**Parallelization**: The best way to optimize mrFAST is to split the reads into chunks that fit into the memory of the cluster nodes, and implement an MPI wrapper in an _embarrassingly parallel_ fashion. The multithreaded version of mrFAST will be released after extensive testing. We recommend the following criteria to split the reads:
+
+* Single End Mode: The number of reads should be approximately ((M-600)/(4*L)) million where M is the size of the memory for the cluster node (in megabytes) and L is the read length. If you have more nodes, you can make the chunks smaller to use the nodes efficiently. For example, if the library length is 50bp and the memory of nodes is 2 GB, each chunk should contain (2000-600)/(4*50)= 7 million reads.
+* Paired End Mode: The number of reads in each file should not exceed 1 million (500,000 pairs), however chunk size of 500,000 reads (250,000 pairs)  is recommended.
