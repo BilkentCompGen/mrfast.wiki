@@ -100,7 +100,7 @@ mrFAST can report the discordant mapping for use of Variation Hunter. The --min 
 
 **General Options:**
 
-    -v | --version 	Shows the current version.                                  
+    -v | --version      Shows the current version.                                  
     -h 	                Shows the help screen.
 
 **Indexing Options:**
@@ -108,3 +108,26 @@ mrFAST can report the discordant mapping for use of Variation Hunter. The --min 
      --index [file] 	Generate an index from the specified fasta file.
      --ws [int]         Set window size for indexing (default:12 max:15).
 
+**Searching Options:**
+
+    --search [file]  	Search the specified genome. Index file should be in same directory as the fasta file.
+    --pe	Search will be done in paired-end mode
+    --mp	Search will be done in matepair mode
+    --seq [file] 	Input sequences in fasta/fastq format [file]. If pairend reads are interleaved, use this option.
+    --seq1 [file] 	Input sequences in fasta/fastq format [file] (First file). Use this option to indicate the first file of paired-end reads
+    --seq2 [file] 	Input sequences in fasta/fastq format [file] (Second file). Use this option to indicate the second file of paired-end reads.
+    -o [file] 	Output of the mapped sequences (SAM format). The default is "output".
+    -u [file]	FASTA/FASTQ file for the unmapped sequences. The default is "unmapped".
+    -e [int] 	Maximum allowed edit distance (default 4% of the read length). Note that although the current version is limited with up to 4+4 indels, it supports any number of substitution errors.
+    --min [int] 	Min inferred distance allowed between two pairend sequences.
+    --max [int] 	Max inferred distance allowed between two pairend sequences.
+    --discordant-vh 	To return all discordant map locations ready for the Variation Hunter program, and OEA map locations ready for the NovelSeq.
+    --best 	Return "best" location only (single-end mode).
+    --seqcomp 	Indicates that the input sequences are compressed (gz).
+    --outcomp 	Indicates that output file should be compressed (gz).
+    --maxoea [int]	Max number of One End Anchored (OEA) returned for each read pair. Minimum of 100 is recommendded for NovelSeq use.
+    --maxdis [int]	Max number of discordant map locations returned for each read pair.
+    --crop [int] 	Crop the input reads at position [int].
+    --sample [string]	Sample name to be added to the SAM header (optional).
+    --rg [string]	Read group ID to be added to the SAM header (optional).
+    --lib [string]	Library name to be added to the SAM header (optional).
