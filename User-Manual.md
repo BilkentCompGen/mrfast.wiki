@@ -96,5 +96,15 @@ mrFAST can report the discordant mapping for use of Variation Hunter. The --min 
 
      $>./mrfast --search refgen.fasta --pe --discordant-vh --seq reads.fastq --min 150 --max 750
 
+## Parameters
 
+**General Options:**
+
+    -v | --version 	Shows the current version.                                  
+    -h 	                Shows the help screen.
+
+**Indexing Options:**
+
+     --index [file] 	Generate an index from the specified fasta file.
+     --ws [int]         Set window size for indexing (default:12 max:15).
 
