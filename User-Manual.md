@@ -70,9 +70,9 @@ mrFAST can map single-end reads and paired-end reads to a reference genome. mrFA
 
 **NOTE:** mrFAST will assume that the read lengths are uniform within a file (paired-ends may differ from each other). If the lengths of the reads are not the same in a file, it may crash or output incorrectly formatted SAM files.
 
-**Single-end Reads - Single Mode**
+**Single-end Reads**
 
-To map single reads to a reference genome in single mode, run the following command. Use "--seq" to specify the input file. refgen.fa and refgen.fa.index should be in the same folder. You can load a multi-sequence FASTA file as the reference genome.
+To map single reads to a reference genome, run the following command. Use "--seq" to specify the input file. refgen.fa and refgen.fa.index should be in the same folder. You can load a multi-sequence FASTA file as the reference genome.
 
      $>./mrfast --search refgen.fa --seq reads.fastq
 
@@ -86,7 +86,7 @@ By default, mrFAST reports all the locations per read. If you need one "best" ma
 
 **Paired-end Reads**
 
-To map paired-end reads, use "--pe" option. The mapping can be done in single/batch mode. If the reads are in two different files, you have to use "--seq1/--seq2" to indicate the files. If the reads are interleaved, use "--seq" to indicated the file. The distance allowed between the paired-end reads should be specified with "--min" and "--max". "--min" and "--max" specify the minmum and maximum of the inferred size (the distance between outer edges of the mapping mates).
+To map paired-end reads, use "--pe" option. If the reads are in two different files, you have to use "--seq1/--seq2" to indicate the files. If the reads are interleaved, use "--seq" to indicated the file. The distance allowed between the paired-end reads should be specified with "--min" and "--max". "--min" and "--max" specify the minmum and maximum of the inferred size (the distance between outer edges of the mapping mates).
 
      $>./mrfast --search refgen.fasta --pe --seq reads.fastq --min 150 --max 250 
 
