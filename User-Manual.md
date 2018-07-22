@@ -50,7 +50,7 @@ On Unix/Linux systems, we recommend using GNU gcc version > 4.1.2 as your compil
 
 ***
 
-##Indexing
+## Indexing
 
 By default mrFAST uses the window size of 12 characters to generate its index. Please be advised that if you do not choose the window size carefully, you will lose sensitivity. Longer seed length doesn't always mean faster mapping speed, as it alters the Cheap Key Selection module of the FastHASH algorithm.
 
@@ -66,7 +66,7 @@ Upon the completion of the indexing phase, you can find "refgen.fasta.index" in 
 
 ***
 
-##Mapping
+## Mapping
 mrFAST can map single-end reads and paired-end reads to a reference genome. mrFAST supports both fasta and fastq formats.
 
 **NOTE:** mrFAST will assume that the read lengths are uniform within a file (paired-ends may differ from each other). If the lengths of the reads are not the same in a file, it may crash or output incorrectly formatted SAM files.
@@ -135,7 +135,7 @@ mrFAST can report the discordant mapping for use of Variation Hunter. The --min 
 
 ***
 
-##Output Files
+## Output Files
 
 **Single-End Mode:** In the single-end mode mrFAST will generate two files as specified by the "-o" and "-u" parameters. Default filenename if the "-o" parameter is not specified is "output"; and default filename for the "-u" parameter is "unmapped".
 
@@ -151,7 +151,7 @@ mrFAST can report the discordant mapping for use of Variation Hunter. The --min 
 * output.DIVET.vh file ("-o" option changes the prefix "output"): This file includes all possible map locations for the read pairs that cannot be concordantly mapped. This file can be loaded by [VariationHunter](http://variationhunter.sf.net) tool for structural variation discovery.
 * output_OEA.sam file: Contains the OEA (One-End-Anchored) reads (paired-end reads where only one read can be mapped to the genome). The output is in SAM format, contains the map location of read that can be mapped to the genome. The unmapped reads of an OEA read pair are not reported in separate lines; instead the sequence and quality information is given in the line that specifies the map location of the mapped read. We use optional fields NS and NQ to specify the unmapped sequence and unmapped quality information. This file can be loaded by [NovelSeq](http://novelseq.sourceforge.net/) tool for novel sequence discovery, however format conversion might be required; please see the [NovelSeq](http://novelseq.sourceforge.net/) documentation.
 
-_NOTE: mrFAST will report many (up to 100 by default) possible map locations for the "mapped" read of OEA  matepais. This will generate a large file due to repeats and duplications. This file can be limited through the --maxoea parameter (version 2.1.0.0 and above)._
+**NOTE**: mrFAST will report many (up to 100 by default) possible map locations for the "mapped" read of OEA  matepais. This will generate a large file due to repeats and duplications. This file can be limited through the --maxoea parameter (version 2.1.0.0 and above)._
 
 ***
 
