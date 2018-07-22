@@ -5,6 +5,7 @@ mrFAST is a read mapper that is designed to map short reads to reference genome 
 **_If the lengths of the reads are not the same in a file, it may crash or output incorrectly formatted SAM files._**
 
 ***
+
 ## Citations
 [Personalized copy number and segmental duplication maps using next-generation sequencing.](http://www.ncbi.nlm.nih.gov/pubmed/19718026) Can Alkan, Jeffrey M. Kidd, Tomas Marques-Bonet, Gozde Aksay, Francesca Antonacci, Fereydoun Hormozdiari, Jacob O. Kitzman, Carl Baker, Maika Malig, Onur Mutlu, S. Cenk Sahinalp, Richard A. Gibbs, Evan E. Eichler. Nature Genetics, Oct, 41(10):1061-1067, 2009.
 
