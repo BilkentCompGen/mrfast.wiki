@@ -14,5 +14,5 @@ mrFAST is designed to map short reads generated with the Illumina platform to re
 * Multithreading
 
 ### [User Manual] (User Manual)
-### [mrfast Releases] (Releases.md)
+### [mrFAST Releases] (https://github.com/BilkentCompGen/mrfast/wiki/Releases)
 ### [Related Projects] (Related Projects)
